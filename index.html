@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Warung Ardana</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="./dist/output.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="scroll-smooth bg-[#F0F0F0] font-['Poppins'] text-[#361F19]">
+
+    <!-- ============================================ -->
+    <!-- MAIN BACKGROUND                              -->
+    <!-- ============================================ -->
+
+    <div
+        class="min-h-screen bg-cover bg-center bg-no-repeat"
+        style="background-image: url('src/assets/Vector.png');"
+    >
+
+        <!-- ============================================ -->
+        <!-- NAVBAR                                       -->
+        <!-- ============================================ -->
+
+        <header class="relative z-50">
+
+            <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+                <!-- Logo -->
+                <a
+                    href="#home"
+                    class="text-2xl font-extrabold tracking-tight text-[#38251D]"
+                >
+                    Warung Ardana
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="flex items-center gap-8">
+
+                    <a
+                        href="#home"
+                        class="rounded-full bg-[#38251D] px-5 py-2 font-medium text-white transition hover:bg-[#B66B00]"
+                    >
+                        Home
+                    </a>
+
+                    <a
+                        href="#fasilitas"
+                        class="font-medium transition hover:text-[#B66B00]"
+                    >
+                        Fasilitas
+                    </a>
+
+                    <a
+                        href="#menu"
+                        class="font-medium transition hover:text-[#B66B00]"
+                    >
+                        Menu
+                    </a>
+
+                    <a
+                        href="#kontak"
+                        class="font-medium transition hover:text-[#B66B00]"
+                    >
+                        Kontak
+                    </a>
+
+                    <!-- Shopping Cart -->
+                    <button
+                        type="button"
+                        aria-label="Keranjang belanja"
+                        class="transition hover:scale-110"
+                    >
+                        <img
+                            src="src/assets/image 1.png"
+                            alt="Keranjang"
+                            class="h-10 w-auto"
+                        >
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </header>
+
+
+        <!-- ============================================ -->
+        <!-- HERO SECTION                                 -->
+        <!-- ============================================ -->
+
+        <main>
+
+            <section
+                id="home"
+                class="relative mx-auto flex min-h-[620px] max-w-7xl items-center justify-between gap-12 overflow-hidden px-10 py-16"
+            >
+
+                <!-- HERO TEXT -->
+                <div class="z-10 w-1/2 text-left">
+
+                    <h1 class="text-6xl font-extrabold leading-tight tracking-tight">
+
+                        <span class="text-[#B66B00]">Ngopi</span> Cihuy,
+                        Mabar <span class="text-[#B66B00]">Cuy!</span>
+
+                    </h1>
+
+                    <h2 class="mt-3 text-4xl font-extrabold text-[#B66B00]">
+                        Warung Ardana
+                    </h2>
+
+                    <p class="mt-4 max-w-lg text-base font-medium leading-8">
+                        Yang ngerasa keren ngopi disini woi.
+                    </p>
+
+
+                    <!-- HERO BUTTONS -->
+                    <div class="mt-9 flex items-center gap-4">
+
+                        <a
+                            href="#menu"
+                            class="rounded-full bg-[#B66B00] px-8 py-4 font-semibold text-white shadow-lg shadow-orange-900/10 transition hover:-translate-y-1 hover:bg-[#965700]"
+                        >
+                            Pesan Sekarang →
+                        </a>
+
+                        <a
+                            href="#fasilitas"
+                            class="rounded-full border-2 border-[#38251D] px-8 py-4 font-semibold text-[#38251D] transition hover:bg-[#38251D] hover:text-white"
+                        >
+                            Lihat Fasilitas
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HERO ILLUSTRATION -->
+                <div class="relative flex w-1/2 items-center justify-center">
+
+                    <img
+                        src="src/assets/Desain tanpa judul (6) 1.png"
+                        alt="Ilustrasi kucing Warung Ardana"
+                        class="relative z-10 h-auto w-full max-w-[500px] object-contain"
+                    >
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ============================================ -->
+    <!-- FACILITIES SECTION                          -->
+    <!-- ============================================ -->
+
+    <section
+        id="fasilitas"
+        class="w-full bg-white px-6 py-20"
+    >
+
+        <div class="mx-auto max-w-7xl">
+
+            <!-- Section Heading -->
+            <div class="mb-8">
+
+                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                    Fasilitas
+                </h2>
+
+                <p class="mt-1 text-sm text-[#361F19]">
+                    WiFi, colokan, dan tempat duduk indoor maupun outdoor.
+                </p>
+
+            </div>
+
+
+            <!-- Facilities Grid -->
+            <div class="grid grid-cols-4 place-items-center gap-4">
+
+
+                <!-- WIFI -->
+                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
+
+                    <img
+                        src="src/assets/icon_wifi.svg"
+                        alt="WiFi"
+                        class="h-[120px] w-[120px] object-contain"
+                    >
+
+                    <h3 class="mt-5 text-sm font-bold text-black">
+                        WiFi Ngebut
+                    </h3>
+
+                    <p class="mt-1 text-[10px] text-black">
+                        Koneksi untuk mabar.
+                    </p>
+
+                </div>
+
+
+                <!-- PLUG -->
+                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
+
+                    <img
+                        src="src/assets/icon_plug.svg"
+                        alt="Colokan listrik"
+                        class="h-[120px] w-[120px] object-contain"
+                    >
+
+                    <h3 class="mt-5 text-sm font-bold text-black">
+                        Banyak Colokan Listrik
+                    </h3>
+
+                    <p class="mt-1 text-[10px] text-black">
+                        Colok laptop dan HP di sini.
+                    </p>
+
+                </div>
+
+
+                <!-- PLANT -->
+                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
+
+                    <img
+                        src="src/assets/icon_plant.svg"
+                        alt="Indoor dan outdoor"
+                        class="h-[120px] w-[120px] object-contain"
+                    >
+
+                    <h3 class="mt-5 text-sm font-bold text-black">
+                        Area Indoor & Outdoor
+                    </h3>
+
+                    <p class="mt-1 text-[10px] text-black">
+                        Duduk di dalam atau luar.
+                    </p>
+
+                </div>
+
+
+                <!-- FOOD -->
+                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
+
+                    <img
+                        src="src/assets/icon_food.svg"
+                        alt="Makanan"
+                        class="h-[120px] w-[120px] object-contain"
+                    >
+
+                    <h3 class="mt-5 text-sm font-bold text-black">
+                        Makanan Berat & Cemilan
+                    </h3>
+
+                    <p class="mt-1 text-[10px] text-black">
+                        Nikmati berbagai menu.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================ -->
+    <!-- MENU SECTION                                 -->
+    <!-- ============================================ -->
+    
+    <section
+        id="menu"
+        class="w-full bg-[#F0F0F0] px-6 py-16"
+        style="background-image: linear-gradient(to right, #DCDCDC 1px, transparent 1px), linear-gradient(to bottom, #DCDCDC 1px, transparent 1px); background-size: 28px 28px;"
+    >
+    
+        <div class="mx-auto max-w-7xl">
+        
+            <!-- Section Heading -->
+            <div class="mb-8">
+                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                    Menu Kami
+                </h2>
+            
+                <p class="mt-1 text-sm text-[#361F19]">
+                    Nikmati berbagai pilihan makanan dan minuman kami.
+                </p>
+            </div>
+        
+        
+            <!-- CATEGORY FILTER -->
+            <div class="mb-8 flex items-center gap-3">
+            
+                <button
+                    type="button"
+                    data-filter="all"
+                    class="menu-filter rounded-full bg-[#38251D] px-6 py-2 text-sm font-semibold text-white transition hover:bg-[#B66B00]"
+                >
+                    Semua
+                </button>
+            
+                <button
+                    type="button"
+                    data-filter="makanan"
+                    class="menu-filter rounded-full border border-[#38251D] bg-white px-6 py-2 text-sm font-semibold text-[#38251D] transition hover:bg-[#B66B00] hover:text-white"
+                >
+                    Makanan
+                </button>
+            
+                <button
+                    type="button"
+                    data-filter="minuman"
+                    class="menu-filter rounded-full border border-[#38251D] bg-white px-6 py-2 text-sm font-semibold text-[#38251D] transition hover:bg-[#B66B00] hover:text-white"
+                >
+                    Minuman
+                </button>
+            
+            </div>
+        
+        
+            <!-- MENU GRID -->
+            <div
+                id="menu-container"
+                class="grid h-[844px] grid-cols-4 grid-rows-[repeat(3,260px)] auto-rows-[260px] gap-6 place-items-center overflow-y-auto overscroll-contain pr-3"
+            >
+        
+
+                <!-- MAKANAN -->
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="makanan" data-price="15000" data-name="Indomie Goreng">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍜</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Indomie Goreng</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 15.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="makanan" data-price="14000" data-name="Indomie Rebus">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍜</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Indomie Rebus</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 14.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="makanan" data-price="13000" data-name="Kentang Goreng">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍟</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kentang Goreng</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 13.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="makanan" data-price="5000" data-name="Emping">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥜</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Emping</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 5.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="makanan" data-price="5000" data-name="Kerupuk">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍘</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kerupuk</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 5.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MINUMAN -->
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="7000" data-name="Kopi O">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">☕</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kopi O</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 7.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="8000" data-name="Kopi Susu">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥛</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kopi Susu</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 8.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="14000" data-name="Kopi Milo Susu">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥤</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kopi Milo Susu</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 14.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="6000" data-name="Teh O">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍵</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Teh O</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 6.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="8000" data-name="Teh Susu">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥛</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Teh Susu</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 8.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="7000" data-name="Teh Obeng">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🧊</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Teh Obeng</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 7.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Teh Tarik Panas">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">☕</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Teh Tarik Panas</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="12000" data-name="Teh Tarik Es">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🧋</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Teh Tarik Es</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 12.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Sirup ABC">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍹</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Sirup ABC</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Milo Panas">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">☕</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Milo Panas</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="12000" data-name="Milo Es">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🧊</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Milo Es</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 12.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Extra Joss">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥤</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Extra Joss</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Kuku Bima">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥤</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Kuku Bima</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="8000" data-name="Jeruk Panas">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🍊</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Jeruk Panas</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 8.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Jeruk Es">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🧊</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Jeruk Es</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="8000" data-name="Susu Putih Panas">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🥛</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Susu Putih Panas</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 8.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card w-full max-w-[350px] overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    data-category="minuman" data-price="10000" data-name="Susu Putih Es">
+                    <div class="flex h-40 items-center justify-center bg-[#D9D9D9] text-5xl">🧊</div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-[#38251D]">Susu Putih Es</h3>
+                        <div class="mt-3 flex items-center justify-between">
+                            <span class="font-semibold text-[#B66B00]">Rp 10.000</span>
+                            <button type="button" class="add-to-cart rounded-full bg-[#B66B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#965700]">+ Tambah</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        
+        </div>
+    
+    </section>
+
+
+    <!-- ============================================ -->
+    <!-- CHECKOUT SECTION                             -->
+    <!-- ============================================ -->
+    
+    <section
+        id="checkout"
+        class="w-full bg-[#F0F0F0] px-10 py-12"
+    >
+    
+        <div class="mx-auto max-w-6xl">
+        
+            <!-- Section Heading -->
+            <div class="mb-5">
+            
+                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                    Checkout
+                </h2>
+            
+                <p class="mt-1 text-xs text-[#361F19]">
+                    Isi data dibawah ini, ntar disini pesenannya.
+                </p>
+            
+            </div>
+        
+        
+            <!-- CHECKOUT LAYOUT -->
+            <div class="grid grid-cols-2 items-start gap-8">
+            
+            
+                <!-- LEFT: CUSTOMER ORDER FORM -->
+                <div class="rounded-2xl border border-[#B8A99F] bg-white p-5">
+                
+                    <form id="checkout-form" class="space-y-3">
+                    
+                        <!-- Customer Name -->
+                        <div>
+                            <label for="customer-name"
+                                class="mb-1 block text-xs font-medium text-[#38251D]">
+                                Nama
+                            </label>
+                        
+                            <input
+                                type="text"
+                                id="customer-name"
+                                name="customer-name"
+                                placeholder="Nama Kamu"
+                                class="w-full rounded-lg border border-[#B8A99F] px-3 py-2 text-xs outline-none focus:border-[#B66B00]"
+                                required
+                            >
+                        </div>
+                    
+                    
+                        <!-- WhatsApp Number -->
+                        <div>
+                            <label for="customer-phone"
+                                class="mb-1 block text-xs font-medium text-[#38251D]">
+                                Nomor WhatsApp
+                            </label>
+                        
+                            <input
+                                type="tel"
+                                id="customer-phone"
+                                name="customer-phone"
+                                placeholder="08xx xxxx xxxx"
+                                class="w-full rounded-lg border border-[#B8A99F] px-3 py-2 text-xs outline-none focus:border-[#B66B00]"
+                                required
+                            >
+                        </div>
+                    
+                    
+                        <!-- Order Type -->
+                        <div>
+                            <p class="mb-1 text-xs font-medium text-[#38251D]">
+                                Tipe Pesanan
+                            </p>
+                        
+                            <div class="grid grid-cols-2 gap-2">
+                            
+                                <label class="cursor-pointer">
+                                    <input
+                                        type="radio"
+                                        name="order-type"
+                                        value="Dine In"
+                                        class="peer sr-only"
+                                        checked
+                                    >
+                                
+                                    <span class="block rounded-lg border border-[#B8A99F] px-3 py-2 text-center text-xs font-semibold transition peer-checked:border-[#B66B00] peer-checked:bg-[#B66B00] peer-checked:text-white">
+                                        Dine In
+                                    </span>
+                                </label>
+                            
+                                <label class="cursor-pointer">
+                                    <input
+                                        type="radio"
+                                        name="order-type"
+                                        value="Takeaway"
+                                        class="peer sr-only"
+                                    >
+                                
+                                    <span class="block rounded-lg border border-[#B8A99F] px-3 py-2 text-center text-xs font-semibold transition peer-checked:border-[#B66B00] peer-checked:bg-[#B66B00] peer-checked:text-white">
+                                        Takeaway
+                                    </span>
+                                </label>
+                            
+                            </div>
+                        </div>
+                    
+                    
+
+                        <!-- Table Number -->
+                        <div id="table-number-field">
+                            <label
+                                for="table-number"
+                                class="mb-1 block text-xs font-medium text-[#38251D]"
+                            >
+                                Nomor Meja
+                            </label>
+                        
+                            <input
+                                type="text"
+                                id="table-number"
+                                name="table-number"
+                                placeholder="Contoh: 7"
+                                class="w-full rounded-lg border border-[#B8A99F] px-3 py-2 text-xs outline-none focus:border-[#B66B00]"
+                            >
+                        </div>
+
+
+                        <!-- Payment Method -->
+                        <div>
+                            <p class="mb-1 text-xs font-medium text-[#38251D]">
+                                Metode Pembayaran
+                            </p>
+                        
+                            <div class="grid grid-cols-2 gap-2">
+                            
+                                <label class="cursor-pointer">
+                                    <input
+                                        type="radio"
+                                        name="payment-method"
+                                        value="Cash"
+                                        class="peer sr-only"
+                                        checked
+                                    >
+                                
+                                    <span class="block rounded-lg border border-[#B8A99F] px-3 py-2 text-center text-xs font-semibold transition peer-checked:border-[#B66B00] peer-checked:bg-[#B66B00] peer-checked:text-white">
+                                        Cash
+                                    </span>
+                                </label>
+                            
+                                <label class="cursor-pointer">
+                                    <input
+                                        type="radio"
+                                        name="payment-method"
+                                        value="QRIS"
+                                        class="peer sr-only"
+                                    >
+                                
+                                    <span class="block rounded-lg border border-[#B8A99F] px-3 py-2 text-center text-xs font-semibold transition peer-checked:border-[#B66B00] peer-checked:bg-[#B66B00] peer-checked:text-white">
+                                        QRIS
+                                    </span>
+                                </label>
+                            
+                            </div>
+                        </div>
+                    
+                    
+                        <!-- Submit Button -->
+                        <button
+                            type="submit"
+                            class="w-full rounded-lg bg-[#B66B00] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#965700]"
+                        >
+                            Buat Pesanan
+                        </button>
+                    
+                    </form>
+                
+                </div>
+            
+            
+                <!-- RIGHT: ORDER SUMMARY -->
+                <div class="rounded-2xl border border-[#B8A99F] bg-white p-5">
+                
+                    <h3 class="mb-5 text-sm font-bold text-[#38251D]">
+                        Ringkasan Pesanan
+                        (<span id="total-items">0</span> item)
+                    </h3>
+                
+                    <!-- Order Items -->
+                    <div id="order-items" class="space-y-3 text-xs">
+                        <p id="empty-order" class="py-8 text-center text-gray-400">
+                            Belum ada pesanan.
+                        </p>
+                    </div>
+                
+                
+                    <!-- Total -->
+                    <div class="mt-8 flex justify-between border-t border-[#D9D9D9] pt-4 text-xs font-bold text-[#38251D]">
+                    
+                        <span>Total Pesanan</span>
+                    
+                        <span id="order-total" class="text-[#B66B00]">
+                            Rp 0
+                        </span>
+                    
+                    </div>
+                
+                </div>
+            
+            </div>
+        
+        </div>
+    
+    </section>
+
+
+    <!-- ============================================ -->
+    <!-- FOOTER SECTION -->
+    <!-- ============================================ -->
+
+    <footer id="kontak" class="bg-[#361F19] text-white">
+
+        <div class="mx-auto grid max-w-7xl grid-cols-3 gap-16 px-12 py-16">
+
+            <!-- BRAND DESCRIPTION -->
+            <div>
+                <h2 class="mb-4 text-2xl font-bold">
+                    Warung Ardana
+                </h2>
+
+                <p class="text-justify text-xs leading-relaxed text-gray-200">
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit, sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua.
+                </p>
+            </div>
+
+            <!-- PAGES -->
+            <div>
+                <h3 class="mb-5 text-base font-bold">Pages</h3>
+
+                <ul class="space-y-4 text-xs text-gray-200">
+                    <li>
+                        <a href="#home" class="hover:text-[#B66B00]">Home</a>
+                    </li>
+                    <li>
+                        <a href="#fasilitas" class="hover:text-[#B66B00]">Fasilitas</a>
+                    </li>
+                    <li>
+                        <a href="#menu" class="hover:text-[#B66B00]">Menu</a>
+                    </li>
+                    <li>
+                        <a href="#kontak" class="hover:text-[#B66B00]">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- LINKS & CONTACTS -->
+            <div>
+                <h3 class="mb-5 text-base font-bold">
+                    Links & Contacts
+                </h3>
+
+                <ul class="space-y-4 text-xs text-gray-200">
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                            <img src="src/assets/icon_footer_facebook.svg"
+                                alt="Facebook"
+                                class="h-5 w-5 object-contain">
+                            Facebook
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                            <img src="src/assets/icon_footer_instagram.svg"
+                                alt="Instagram"
+                                class="h-5 w-5 object-contain">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                            <img src="src/assets/icon_footer_gmaps.svg"
+                                alt="Google Maps"
+                                class="h-5 w-5 object-contain">
+                            Google Maps
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                            <img src="src/assets/icon_footer_whatsapp.svg"
+                                alt="WhatsApp"
+                                class="h-5 w-5 object-contain">
+                            WhatsApp
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="bg-[#B66B00] py-5 text-center">
+            <p class="text-xs font-medium text-white">
+                © 2026 Warung Ardana
+            </p>
+        </div>
+
+    </footer>
+
+    
+    <!-- ============================================ -->
+    <!-- JAVASCRIPT                                   -->
+    <!-- ============================================ -->
+
+    <script src="./src/js/app.js"></script>
+
+</body>
+
+</html>
