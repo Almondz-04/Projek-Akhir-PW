@@ -22,18 +22,17 @@
     <!-- MAIN BACKGROUND                              -->
     <!-- ============================================ -->
 
-    <div
-        class="min-h-screen bg-cover bg-center bg-no-repeat"
-        style="background-image: url('src/assets/Vector.png');"
-    >
+    <div class="min-h-screen">
 
         <!-- ============================================ -->
         <!-- NAVBAR                                       -->
         <!-- ============================================ -->
 
-        <header class="relative z-50">
+        <header id="main-navbar" 
+        class="fixed inset-x-0 top-0 z-50 w-full bg-white shadow-md"
+        >
 
-            <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+            <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
                 <!-- Logo -->
                 <a
@@ -48,44 +47,100 @@
 
                     <a
                         href="#home"
-                        class="rounded-full bg-[#38251D] px-5 py-2 font-medium text-white transition hover:bg-[#B66B00]"
+                        class="nav-link rounded-full px-5 py-2 font-medium transition hover:bg-[#B66B00] hover:text-white"
                     >
                         Home
                     </a>
 
                     <a
                         href="#fasilitas"
-                        class="font-medium transition hover:text-[#B66B00]"
+                        class="nav-link rounded-full px-5 py-2 font-medium transition hover:bg-[#B66B00] hover:text-white"
                     >
                         Fasilitas
                     </a>
 
                     <a
                         href="#menu"
-                        class="font-medium transition hover:text-[#B66B00]"
+                        class="nav-link rounded-full px-5 py-2 font-medium transition hover:bg-[#B66B00] hover:text-white"
                     >
                         Menu
                     </a>
 
                     <a
                         href="#kontak"
-                        class="font-medium transition hover:text-[#B66B00]"
+                        class="nav-link rounded-full px-5 py-2 font-medium transition hover:bg-[#B66B00] hover:text-white"
                     >
                         Kontak
                     </a>
 
-                    <!-- Shopping Cart -->
-                    <button
-                        type="button"
-                        aria-label="Keranjang belanja"
-                        class="transition hover:scale-110"
-                    >
-                        <img
-                            src="src/assets/image 1.png"
-                            alt="Keranjang"
-                            class="h-10 w-auto"
+                    <!-- SHOPPING CART -->
+                    <div class="relative">
+
+                        <button
+                            type="button"
+                            id="cart-toggle"
+                            aria-label="Keranjang belanja"
+                            aria-expanded="false"
+                            class="relative cursor-pointer"
                         >
-                    </button>
+                            <img
+                                src="src/assets/image 1.png"
+                                alt="Keranjang"
+                                class="h-10 w-auto"
+                            >
+
+                            <!-- Cart item count -->
+                            <span
+                                id="cart-badge"
+                                class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-[#B66B00] px-1 text-[10px] font-bold text-white"
+                            >
+                                0
+                            </span>
+                        </button>
+
+                        <!-- CART DROPDOWN -->
+                        <div
+                            id="cart-dropdown"
+                            class="fixed right-6 top-20 z-[60] hidden h-[600px] max-h-[calc(100vh-6rem)] w-[480px] flex-col overflow-hidden rounded-xl border border-[#D9D9D9] bg-white p-6 text-[#38251D] shadow-xl"
+                        >
+
+                            <div class="mb-4 flex shrink-0 items-center justify-between">
+                                <h3 class="text-lg font-bold">
+                                    Keranjang Saya
+                                </h3>
+
+                                <button
+                                    type="button"
+                                    id="cart-close"
+                                    aria-label="Tutup keranjang"
+                                >
+                                    ✕
+                                </button>
+                            </div>
+
+                            <div
+                                id="cart-popup-items"
+                                class="min-h-0 flex-1 space-y-5 overflow-y-auto pr-2 text-sm"
+                            >
+                                <p class="py-8 text-center text-gray-400">
+                                    Belum ada pesanan.
+                                </p>
+                            </div>
+
+                            <div class="mt-4 shrink-0 border-t border-[#D9D9D9] pt-4">
+<a
+                                    href="#checkout"
+                                    id="cart-checkout-link"
+                                    class="block rounded-lg bg-[#B66B00] px-4 py-3 text-center text-xs font-bold text-white transition hover:bg-[#965700]"
+                                >
+                                    Lanjut Checkout
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
 
                 </div>
 
@@ -102,24 +157,26 @@
 
             <section
                 id="home"
-                class="relative mx-auto flex min-h-[620px] max-w-7xl items-center justify-between gap-12 overflow-hidden px-10 py-16"
+                class="relative flex min-h-[620px] w-full items-center justify-between gap-12 overflow-hidden bg-top bg-no-repeat px-10 pt-28 pb-0"
+                style="background-image: url('src/assets/Vector.png');
+                background-size: 100% auto;"
             >
 
                 <!-- HERO TEXT -->
                 <div class="z-10 w-1/2 text-left">
 
-                    <h1 class="text-6xl font-extrabold leading-tight tracking-tight">
+                    <h1 class="text-6xl font-extrabold leading-none tracking-tight">
 
-                        <span class="text-[#B66B00]">Ngopi</span> Cihuy,
-                        Mabar <span class="text-[#B66B00]">Cuy!</span>
+                        <span class="text-[#B66B00]">Ngopi</span> Cihuy,<br>
+                        <Mabar class="text-8xl">Mabar <span class="text-[#B66B00]">Cuy!</span></span>
 
                     </h1>
 
-                    <h2 class="mt-3 text-4xl font-extrabold text-[#B66B00]">
+                    <h2 class="mt-1 text-3xl font-extrabold text-[#B66B00] leading-none">
                         Warung Ardana
                     </h2>
 
-                    <p class="mt-4 max-w-lg text-base font-medium leading-8">
+                    <p class="mt-2 max-w-lg text-xl font-medium leading-tight">
                         Yang ngerasa keren ngopi disini woi.
                     </p>
 
@@ -147,12 +204,12 @@
 
 
                 <!-- HERO ILLUSTRATION -->
-                <div class="relative flex w-1/2 items-center justify-center">
+                <div class="pointer-events-none absolute bottom-0 right-8 z-0 flex h-[560px] w-1/2 items-end justify-center">
 
                     <img
                         src="src/assets/Desain tanpa judul (6) 1.png"
                         alt="Ilustrasi kucing Warung Ardana"
-                        class="relative z-10 h-auto w-full max-w-[500px] object-contain"
+                        class="h-full w-full object-contain object-bottom"
                     >
 
                 </div>
@@ -178,100 +235,74 @@
             <!-- Section Heading -->
             <div class="mb-8">
 
-                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                <h2 class="text-5xl font-extrabold text-[#38251D]">
                     Fasilitas
                 </h2>
 
-                <p class="mt-1 text-sm text-[#361F19]">
+                <p class="mt-1 text-lg text-[#361F19]">
                     WiFi, colokan, dan tempat duduk indoor maupun outdoor.
                 </p>
 
             </div>
 
+            <!-- FACILITIES SLIDER -->
+            <div class="facilities-slider overflow-hidden">
+                <div class="facilities-track">
 
-            <!-- Facilities Grid -->
-            <div class="grid grid-cols-4 place-items-center gap-4">
+                    <!-- WIFI -->
+                    <div class="facility-card">
+                        <img src="src/assets/icon_wifi.svg" alt="WiFi">
+                        <h3>WiFi Ngebut</h3>
+                        <p>Koneksi untuk mabar.</p>
+                    </div>
 
+                    <!-- PLUG -->
+                    <div class="facility-card">
+                        <img src="src/assets/icon_plug.svg" alt="Colokan listrik">
+                        <h3>Banyak Colokan Listrik</h3>
+                        <p>Colok laptop dan HP di sini.</p>
+                    </div>
 
-                <!-- WIFI -->
-                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
+                    <!-- PLANT -->
+                    <div class="facility-card">
+                        <img src="src/assets/icon_plant.svg" alt="Indoor dan outdoor">
+                        <h3>Area Indoor & Outdoor</h3>
+                        <p>Duduk di dalam atau luar.</p>
+                    </div>
 
-                    <img
-                        src="src/assets/icon_wifi.svg"
-                        alt="WiFi"
-                        class="h-[120px] w-[120px] object-contain"
-                    >
+                    <!-- FOOD -->
+                    <div class="facility-card">
+                        <img src="src/assets/icon_food.svg" alt="Makanan">
+                        <h3>Makanan Berat & Cemilan</h3>
+                        <p>Nikmati berbagai menu.</p>
+                    </div>
 
-                    <h3 class="mt-5 text-sm font-bold text-black">
-                        WiFi Ngebut
-                    </h3>
+                    <!-- DUPLICATE CARDS FOR INFINITE SCROLL -->
+                    <div class="facility-card" aria-hidden="true">
+                        <img src="src/assets/icon_wifi.svg" alt="">
+                        <h3>WiFi Ngebut</h3>
+                        <p>Koneksi untuk mabar.</p>
+                    </div>
 
-                    <p class="mt-1 text-[10px] text-black">
-                        Koneksi untuk mabar.
-                    </p>
+                    <div class="facility-card" aria-hidden="true">
+                        <img src="src/assets/icon_plug.svg" alt="">
+                        <h3>Banyak Colokan Listrik</h3>
+                        <p>Colok laptop dan HP di sini.</p>
+                    </div>
 
-                </div>
+                    <div class="facility-card" aria-hidden="true">
+                        <img src="src/assets/icon_plant.svg" alt="">
+                        <h3>Area Indoor & Outdoor</h3>
+                        <p>Duduk di dalam atau luar.</p>
+                    </div>
 
-
-                <!-- PLUG -->
-                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
-
-                    <img
-                        src="src/assets/icon_plug.svg"
-                        alt="Colokan listrik"
-                        class="h-[120px] w-[120px] object-contain"
-                    >
-
-                    <h3 class="mt-5 text-sm font-bold text-black">
-                        Banyak Colokan Listrik
-                    </h3>
-
-                    <p class="mt-1 text-[10px] text-black">
-                        Colok laptop dan HP di sini.
-                    </p>
-
-                </div>
-
-
-                <!-- PLANT -->
-                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
-
-                    <img
-                        src="src/assets/icon_plant.svg"
-                        alt="Indoor dan outdoor"
-                        class="h-[120px] w-[120px] object-contain"
-                    >
-
-                    <h3 class="mt-5 text-sm font-bold text-black">
-                        Area Indoor & Outdoor
-                    </h3>
-
-                    <p class="mt-1 text-[10px] text-black">
-                        Duduk di dalam atau luar.
-                    </p>
+                    <div class="facility-card" aria-hidden="true">
+                        <img src="src/assets/icon_food.svg" alt="">
+                        <h3>Makanan Berat & Cemilan</h3>
+                        <p>Nikmati berbagai menu.</p>
+                    </div>
 
                 </div>
-
-
-                <!-- FOOD -->
-                <div class="flex h-[250px] w-[200px] flex-col items-center justify-center rounded-2xl bg-[#D9D9D9] p-5 text-center">
-
-                    <img
-                        src="src/assets/icon_food.svg"
-                        alt="Makanan"
-                        class="h-[120px] w-[120px] object-contain"
-                    >
-
-                    <h3 class="mt-5 text-sm font-bold text-black">
-                        Makanan Berat & Cemilan
-                    </h3>
-
-                    <p class="mt-1 text-[10px] text-black">
-                        Nikmati berbagai menu.
-                    </p>
-
-                </div>
-
 
             </div>
 
@@ -294,12 +325,12 @@
         
             <!-- Section Heading -->
             <div class="mb-8">
-                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                <h2 class="text-5xl font-extrabold text-[#38251D]">
                     Menu Kami
                 </h2>
             
-                <p class="mt-1 text-sm text-[#361F19]">
-                    Nikmati berbagai pilihan makanan dan minuman kami.
+                <p class="mt-1 text-lg text-[#361F19]">
+                    Mulai dari Rp6.000 an cuy.
                 </p>
             </div>
         
@@ -337,7 +368,7 @@
             <!-- MENU GRID -->
             <div
                 id="menu-container"
-                class="grid h-[844px] grid-cols-4 grid-rows-[repeat(3,260px)] auto-rows-[260px] gap-6 place-items-center overflow-y-auto overscroll-contain pr-3"
+                class="grid h-[844px] grid-cols-4 grid-rows-[repeat(3,260px)] auto-rows-[260px] gap-6 place-items-center overflow-y-auto overscroll-auto pr-3"
             >
         
 
@@ -628,12 +659,12 @@
             <!-- Section Heading -->
             <div class="mb-5">
             
-                <h2 class="text-4xl font-extrabold text-[#38251D]">
+                <h2 class="text-5xl font-extrabold text-[#38251D]">
                     Checkout
                 </h2>
             
-                <p class="mt-1 text-xs text-[#361F19]">
-                    Isi data dibawah ini, ntar disini pesenannya.
+                <p class="mt-1 text-lg text-[#361F19]">
+                    Isi data dibawah ini, ntar disiapin pesanannya.
                 </p>
             
             </div>
@@ -804,8 +835,8 @@
                     </h3>
                 
                     <!-- Order Items -->
-                    <div id="order-items" class="space-y-3 text-xs">
-                        <p id="empty-order" class="py-8 text-center text-gray-400">
+                    <div id="order-items" class="space-y-3 text-xs max-h-[256px] overflow-y-auto pr-2">
+                        <p class="py-8 text-center text-gray-400">
                             Belum ada pesanan.
                         </p>
                     </div>
@@ -837,7 +868,7 @@
 
     <footer id="kontak" class="bg-[#361F19] text-white">
 
-        <div class="mx-auto grid max-w-7xl grid-cols-3 gap-16 px-12 py-16">
+        <div class="mx-auto grid max-w-7xl grid-cols-2 gap-16 px-12 py-28 justify-items-center">
 
             <!-- BRAND DESCRIPTION -->
             <div>
@@ -846,83 +877,82 @@
                 </h2>
 
                 <p class="text-justify text-xs leading-relaxed text-gray-200">
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipiscing elit, sed do eiusmod tempor
-                    incididunt ut labore et dolore magna aliqua.
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
                 </p>
             </div>
 
-            <!-- PAGES -->
-            <div>
-                <h3 class="mb-5 text-base font-bold">Pages</h3>
+            <div class="flex gap-12">
+                <!-- PAGES -->
+                <div>
+                    <h3 class="mb-5 text-base font-bold">Pages</h3>
 
-                <ul class="space-y-4 text-xs text-gray-200">
-                    <li>
-                        <a href="#home" class="hover:text-[#B66B00]">Home</a>
-                    </li>
-                    <li>
-                        <a href="#fasilitas" class="hover:text-[#B66B00]">Fasilitas</a>
-                    </li>
-                    <li>
-                        <a href="#menu" class="hover:text-[#B66B00]">Menu</a>
-                    </li>
-                    <li>
-                        <a href="#kontak" class="hover:text-[#B66B00]">Kontak</a>
-                    </li>
-                </ul>
+                    <ul class="space-y-4 text-xs text-gray-200">
+                        <li>
+                            <a href="#home" class="hover:text-[#B66B00]">Home</a>
+                        </li>
+                        <li>
+                            <a href="#fasilitas" class="hover:text-[#B66B00]">Fasilitas</a>
+                        </li>
+                        <li>
+                            <a href="#menu" class="hover:text-[#B66B00]">Menu</a>
+                        </li>
+                        <li>
+                            <a href="#kontak" class="hover:text-[#B66B00]">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- LINKS & CONTACTS -->
+                <div>
+                    <h3 class="mb-5 text-base font-bold">
+                        Links & Contacts
+                    </h3>
+
+                    <ul class="space-y-4 text-xs text-gray-200">
+
+                        <li>
+                            <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                                <img src="src/assets/icon_footer_facebook.svg"
+                                    alt="Facebook"
+                                    class="h-5 w-5 object-contain">
+                                Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                                <img src="src/assets/icon_footer_instagram.svg"
+                                    alt="Instagram"
+                                    class="h-5 w-5 object-contain">
+                                Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                                <img src="src/assets/icon_footer_gmaps.svg"
+                                    alt="Google Maps"
+                                    class="h-5 w-5 object-contain">
+                                Google Maps
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
+                                <img src="src/assets/icon_footer_whatsapp.svg"
+                                    alt="WhatsApp"
+                                    class="h-5 w-5 object-contain">
+                                WhatsApp
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
             </div>
-
-            <!-- LINKS & CONTACTS -->
-            <div>
-                <h3 class="mb-5 text-base font-bold">
-                    Links & Contacts
-                </h3>
-
-                <ul class="space-y-4 text-xs text-gray-200">
-
-                    <li>
-                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
-                            <img src="src/assets/icon_footer_facebook.svg"
-                                alt="Facebook"
-                                class="h-5 w-5 object-contain">
-                            Facebook
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
-                            <img src="src/assets/icon_footer_instagram.svg"
-                                alt="Instagram"
-                                class="h-5 w-5 object-contain">
-                            Instagram
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
-                            <img src="src/assets/icon_footer_gmaps.svg"
-                                alt="Google Maps"
-                                class="h-5 w-5 object-contain">
-                            Google Maps
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#" class="flex items-center gap-3 hover:text-[#B66B00]">
-                            <img src="src/assets/icon_footer_whatsapp.svg"
-                                alt="WhatsApp"
-                                class="h-5 w-5 object-contain">
-                            WhatsApp
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
         </div>
 
         <!-- COPYRIGHT -->
-        <div class="bg-[#B66B00] py-5 text-center">
+        <div class="bg-[#B66B00] py-5 text-center   ">
             <p class="text-xs font-medium text-white">
                 © 2026 Warung Ardana
             </p>

@@ -5,3 +5,66 @@
         @apply cursor-pointer;
     }
 }
+
+/* ============================================
+   FACILITIES INFINITE SLIDER
+============================================ */
+
+.facilities-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.facilities-track {
+    display: flex;
+    width: max-content;
+    gap: 128px;
+    animation: facilities-scroll 25s linear infinite;
+}
+
+/* .facilities-slider:hover .facilities-track {
+    animation-play-state: paused;
+} */
+
+.facility-card {
+    display: flex;
+    width: 200px;
+    height: 250px;
+    flex-shrink: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background-color: #D9D9D9;
+    padding: 20px;
+    text-align: center;
+}
+
+.facility-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.facility-card h3 {
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: black;
+}
+
+.facility-card p {
+    margin-top: 4px;
+    font-size: 10px;
+    color: black;
+}
+
+@keyframes facilities-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-50% - 64px));
+    }
+}
