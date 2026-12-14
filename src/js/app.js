@@ -11,27 +11,59 @@ const menuCards = document.querySelectorAll(".menu-card");
 // MENU FOOD AND DRINK IMAGES
 // ============================================
 
+const menuImageMap = {
+    // FOODS
+    "indomie goreng": "Indomie_Mie_Goreng_Iga_Penyet_1.JPG",
+    "indomie rebus": "indomie_kuah.jpg",
+    "kentang goreng": "kentang goreng.jpg",
+    "emping": "Emping.jpg",
+    "kerupuk": "kerupuk.webp",
+
+    // DRINKS
+    "kopi o": "Kopi_O.jpg",
+    "kopi susu": "kopi_susu.jpeg",
+    "kopi milo susu": "kopi susu milo.webp",
+    "teh o": "teh o.jpg",
+    "teh susu": "teh susu.jpg",
+    "teh obeng": "teh obeng.jpg",
+    "teh tarik panas": "teh tarik panas.jpeg",
+    "teh tarik es": "teh tarik dingin.webp",
+    "sirup abc": "sirup abc.jpg",
+    "milo panas": "milo panas.jpg",
+    "milo es": "milo es.jpg",
+    "extra joss": "ekstra joss.jpeg",
+    "kuku bima": "kuku bima.webp",
+    "jeruk panas": "jeruk panas.jpg",
+    "jeruk es": "es jeruk.jpg",
+    "susu putih panas": "susu putih.webp",
+    "susu putih es": "susu es.jpg"
+};
+
 menuCards.forEach((card) => {
     const imageContainer = card.querySelector(".h-40");
 
     if (!imageContainer) return;
 
-    const imageSource =
-        card.dataset.category === "makanan"
-            ? "src/assets/Indomie%20goreng.jpeg"
-            : "src/assets/Teh%20obeng.jpg";
+    const menuName = card.dataset.name.trim().toLowerCase();
+    const imageFile = menuImageMap[menuName];
+
+    if (!imageFile) {
+        console.warn("Menu image not found:", menuName);
+        return;
+    }
 
     imageContainer.className =
         "h-40 w-full overflow-hidden bg-[#D9D9D9]";
 
     imageContainer.innerHTML = `
         <img
-            src="${imageSource}"
+            src="${encodeURI(`src/assets/${imageFile}`)}"
             alt="${card.dataset.name}"
             class="h-full w-full object-cover"
         >
     `;
 });
+
 
 // Apply filter when a button is clicked
 menuFilters.forEach((button) => {
@@ -435,3 +467,44 @@ window.addEventListener("scroll", updateActiveNavbar);
 window.addEventListener("resize", updateActiveNavbar);
 
 updateActiveNavbar();
+
+
+// ============================================
+// NAVBAR BACKGROUND ON SCROLL
+// ============================================
+
+const heroSection = document.querySelector("#home");
+
+function updateNavbarBackground() {
+    if (!navbar || !heroSection) return;
+
+    const heroBottom = heroSection.getBoundingClientRect().bottom;
+
+    if (heroBottom > navbar.offsetHeight) {
+        // NAVBAR INSIDE HERO
+        navbar.classList.remove(
+            "bg-white/50",
+            "backdrop-blur-md",
+            "shadow-sm"
+        );
+
+        navbar.classList.add("bg-transparent");
+    } else {
+        // NAVBAR OUTSIDE HERO
+        navbar.classList.remove("bg-transparent");
+
+        navbar.classList.add(
+            "bg-white/50",
+            "backdrop-blur-md",
+            "shadow-sm"
+        );
+    }
+}
+
+window.addEventListener("scroll", updateNavbarBackground, {
+    passive: true
+});
+
+window.addEventListener("load", updateNavbarBackground);
+
+updateNavbarBackground();
